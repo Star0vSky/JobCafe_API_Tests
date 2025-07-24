@@ -1,0 +1,49 @@
+// ***********************************************
+// This example commands.js shows you how to
+// create various custom commands and overwrite
+// existing commands.
+//
+// For more comprehensive examples of custom
+// commands please read more here:
+// https://on.cypress.io/custom-commands
+// ***********************************************
+//
+//
+// -- This is a parent command --
+// Cypress.Commands.add('login', (email, password) => { ... })
+//
+//
+// -- This is a child command --
+// Cypress.Commands.add('drag', { prevSubject: 'element'}, (subject, options) => { ... })
+//
+//
+// -- This is a dual command --
+// Cypress.Commands.add('dismiss', { prevSubject: 'optional'}, (subject, options) => { ... })
+//
+//
+// -- This will overwrite an existing command --
+// Cypress.Commands.overwrite('visit', (originalFn, url, options) => { ... })
+
+let adminKey = 'adminadmin'
+
+// Команда для удаления по ID
+
+Cypress.Commands.add('deletePositionById', (id) =>{
+cy.request({
+    method: 'DELETE',
+    url: '/' + id,
+    qs: {key: adminKey}
+}).then ((response) => {
+    console.log(response)
+})
+
+})
+
+Cypress.Commands.add('getJobList', () => {
+    return cy.request('/').then((response) => {
+      expect(response.status).to.equal(200);
+      return response.body.content; 
+
+    });
+
+  });
