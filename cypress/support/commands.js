@@ -26,7 +26,7 @@
 
 let adminKey = 'adminadmin'
 
-// Команда для удаления по ID
+// Delete by ID
 
 Cypress.Commands.add('deletePositionById', (id) =>{
 cy.request({

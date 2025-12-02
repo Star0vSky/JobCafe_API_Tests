@@ -37,7 +37,6 @@ describe('Get Jobs Test', () => {
     })
 
     it('create job listing test from fixtures', () => {
-        // cy.fixture('params.json').then(({ data }) => {
         data.forEach(element => {
 
             cy.request({
@@ -56,12 +55,11 @@ describe('Get Jobs Test', () => {
         });
 
     });
-// });
 
     afterEach(() => {
 
         if(id)cy.deletePositionById(id);
-        // cy.deletePositionById(id);
+        
     });
 
 });
