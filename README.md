@@ -8,16 +8,16 @@ This project demonstrates **Cypress as an API testing tool**, including custom c
 JOBCAFE_API_TESTS
  cypress/
  ├─ e2e/
- │   ├─ job_cafe_api_get_search.cy.js     # GET tests
- │   └─ job_cafe_api_post_delete.cy.js    # POST + DELETE tests
+ │   ├─ job_cafe_api_get_search.cy.js     - GET tests
+ │   └─ job_cafe_api_post_delete.cy.js    - POST + DELETE tests
  │
  ├─ fixtures/
  │   ├─ example.json
- │   └─ params.json                        # test data for POST
+ │   └─ params.json                        - test data for POST
  │
  └─ support/
-     ├─ commands.js                        # custom Cypress commands
-     └─ e2e.js                             # command initialization
+     ├─ commands.js                        - custom Cypress commands
+     └─ e2e.js                             - command initialization
 
  cypress.config.js
 ```
